@@ -1,0 +1,14 @@
+# Add these lines to your shell rc (~/.zshrc or ~/.bashrc) to enable virtualenvwrapper
+# Adjust the path to virtualenvwrapper.sh if it's installed elsewhere on your system.
+
+export WORKON_HOME=$HOME/.virtualenvs
+export VIRTUALENVWRAPPER_PYTHON=$(which python3)
+export VIRTUALENVWRAPPER_VIRTUALENV=$(which virtualenv 2>/dev/null || true)
+# If virtualenvwrapper was installed via pip --user, the helper path may be:
+# $(python3 -m site --user-base)/bin/virtualenvwrapper.sh
+source $(python3 -m site --user-base)/bin/virtualenvwrapper.sh 2>/dev/null || true
+
+# After editing, reload your shell and run:
+#   pip3 install virtualenvwrapper
+#   mkvirtualenv --python=$(which python3) v_dash_to_timelapse
+# then use `workon v_dash_to_timelapse` to activate from anywhere.
